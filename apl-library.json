@@ -1,0 +1,20 @@
+{
+  "name": "cysignals",
+  "package": "cysignals",
+  "version": "1.0.0",
+  "title": "مكتبة cysignals — مكتبة cysignals للغة APL للغة APL",
+  "description": "مكتبة cysignals للغة APL. كلمات عربية للغة APL تلف حزمة cysignals.",
+  "entry": "cysignals_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cysignals"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cysignals"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cysignals"
+}
