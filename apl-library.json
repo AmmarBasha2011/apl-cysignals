@@ -3,7 +3,7 @@
  "package": "cysignals",
  "version": "1.0.0",
  "title": "مكتبة cysignals للغة APL",
- "description": "مكتبة cysignals للغة APL. كلمات عربية للغة APL تلف حزمة cysignals.",
+ "description": "معالجة الإشارات والمقاطعات في Cython بأسماء عربية: الانتظار والنوم واستقبال الإشارات.",
  "entry": "cysignals_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
